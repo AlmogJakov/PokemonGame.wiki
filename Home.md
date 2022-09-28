@@ -1,7 +1,7 @@
 # Pokimon Game 
 **(Optional implementation of the classes in this project)**
 
-![](https://i.ibb.co/3zRcF50/pokimon.jpg)
+![pokimon](https://user-images.githubusercontent.com/68508896/192805771-13a13f21-ec8b-49f7-8851-f9f29fb1ccbd.jpg)
 
 
 1. [Game Rules & implementation of the game through weighted directed graph](#game-rules)
@@ -27,7 +27,7 @@ Therefore, in the thread defined in the class, a sleep of 100 milliseconds is pe
 
 In the login window the user interface is prompted to enter an ID number and then enter a game number in which he wants to play.  
 After each game, the login window will reopen with the results of the previous game.
-![](https://i.ibb.co/tBrRPTg/lst-Results.png)
+![lst-Results](https://user-images.githubusercontent.com/68508896/192805838-dd9ede09-7ee1-4e39-b928-3245acf43a30.png)
 
 ## Init position:
 At the beginning of the game we will first want to place the agents in a strategic position that will bring the biggest score to the first few seconds of the game so that the agent’s speed will increase and thus we will collect more Pokemon in less time.  
@@ -92,5 +92,6 @@ Then the algorithm will temporarily accelerate the number of calls to the server
 * setAsPreviousPok: The method marks a given Pokemon as the last Pokemon the agent tried to access. Implementation is by adding the Pokemon to 'lastPos' HashMap.
 * isPreviousPok: The method checks if the given Pokemon is the previous Pokemon that the agent tried to access. The previous Pokemon is stored inside HashMap by calling the setAsPreviousPok(CL_Pokemon p, CL_Agent a) method. Equality check is performed by a tiny distance between the previous Pokemon and the current Pokemon.
 
-## Our average scores:  
-![](https://i.ibb.co/G5wLWSp/scores.png)
+
+## Our average scores: 
+![scores](https://user-images.githubusercontent.com/68508896/192805933-ec3594ad-db12-4083-9ffe-ebb3ad3614ca.png)
