@@ -72,7 +72,7 @@ Intuitive explanation of the dijkstra algorithm (source: Wikipedia.org):
  The algorithm ends when the new vertex X is the destination or (to find all the fastest paths) when we have visited all the vertices.
 ```
 
-![](https://i.ibb.co/FBnGfjg/pok-Jar-Algo.png)
+![pok-Jar-Algo](https://user-images.githubusercontent.com/68508896/192805562-e353e004-ceae-41ff-8e38-5821fc5e1b70.png)
 
 ### Auxiliary functions for the algorithm:
 * setFruit: The method marks the given Pokemon as the target Pokemon of the given agent. The implementation is by adding the Pokemon as a value to HashMap so that the agent number is the key.
