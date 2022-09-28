@@ -1,2 +1,2 @@
-![](https://i.ibb.co/n0YxCD9/sideEx.jpg)
-![](https://i.ibb.co/3rWzsgs/sample.gif)
+![sideEx](https://user-images.githubusercontent.com/68508896/192806083-8dd77b36-0dff-42d1-b18c-193232ffdeef.jpg)
+![sample](https://user-images.githubusercontent.com/68508896/192806133-89a45430-0f13-4040-aab8-1b41fb68679c.gif)
